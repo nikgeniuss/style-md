@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f0ec">
+  <title>Style-MD — Женская одежда</title>
+  <meta name="description" content="Присоединяйся к Style-MD и получи скидку 10% на первую покупку с промокодом STYLE.">
+  <style>
+    :root { --bg:#f5f0ec; --ink:#292521; --muted:#6b625b; --line:#ded5cd; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--bg); color:var(--ink); font-family:Arial, Helvetica, sans-serif; }
+    .page { min-height:100svh; display:flex; flex-direction:column; }
+    header { width:min(1120px, 100%); margin:0 auto; padding:26px 32px; display:flex; justify-content:center; align-items:center; }
+    .logo { font-size:clamp(22px, 3vw, 30px); font-weight:800; letter-spacing:.16em; }
+    main { width:min(1120px, 100%); margin:0 auto; padding:0 32px 48px; flex:1; }
+    .hero { display:flex; flex-direction:column; align-items:center; gap:20px; }
+    .photo { width:min(760px,100%); min-height:540px; border-radius:4px; background:linear-gradient(145deg,#d8c9bc,#a99a8d); overflow:hidden; position:relative; }
+    .photo img { width:100%; height:100%; min-height:540px; object-fit:cover; display:block; }
+    .copy { width:min(760px,100%); padding:24px 0; } 
+    .channel-button { width:min(760px,100%); }
+    .eyebrow { color:var(--muted); text-transform:uppercase; letter-spacing:.2em; font-size:12px; margin:0 0 20px; }
+    h1 { font-family:Georgia, 'Times New Roman', serif; font-weight:400; font-size:clamp(42px,6vw,76px); line-height:1.04; margin:0 0 22px; }
+    .intro { color:var(--muted); font-size:18px; line-height:1.65; margin:0 0 30px; max-width:440px; }
+    .button { display:inline-flex; justify-content:center; align-items:center; min-height:54px; padding:0 28px; background:var(--ink); color:white; text-decoration:none; font-weight:700; letter-spacing:.03em; border:1px solid var(--ink); transition:background .2s, color .2s; }
+    .button:hover { background:transparent; color:var(--ink); }
+    .offer { margin-top:38px; border-top:1px solid var(--line); padding-top:28px; }
+    .offer h2 { font-family:Georgia, 'Times New Roman', serif; font-size:clamp(25px,3vw,36px); font-weight:400; margin:0 0 12px; }
+    .offer p { color:var(--muted); line-height:1.6; margin:0 0 20px; }
+    .coupon { border:1px dashed #a99a8d; padding:17px 20px; display:flex; align-items:center; justify-content:space-between; gap:16px; max-width:380px; }
+    .coupon small { display:block; color:var(--muted); font-size:11px; letter-spacing:.14em; margin-bottom:5px; }
+    .code { font-size:28px; font-weight:800; letter-spacing:.12em; }
+    .discount { font-size:20px; font-weight:700; white-space:nowrap; }
+    footer { text-align:center; color:var(--muted); font-size:12px; padding:20px; }
+    @media (max-width:700px) {
+      header { padding:22px 20px; }
+      main { padding:0 20px 32px; }
+      .hero { gap:16px; }
+      .photo, .photo img { min-height:0; height:auto; aspect-ratio:4/5; }
+      .copy { padding:4px 0 12px; }
+      .eyebrow { margin-bottom:14px; }
+      h1 { font-size:clamp(40px,12vw,58px); }
+      .intro { font-size:16px; margin-bottom:24px; }
+      .button { width:100%; }
+      .offer { margin-top:30px; padding-top:24px; }
+      .coupon { max-width:none; }
+    }
+    @media (max-width:360px) {
+      main { padding-left:15px; padding-right:15px; }
+      .coupon { padding:14px; }
+      .code { font-size:24px; }
+      .discount { font-size:18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header><div class="logo">STYLE-MD</div></header>
+    <main>
+      <section class="hero">
+        <div class="photo">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=85"
+               alt="Женская модная одежда" />
+        </div>
+        <!-- Ссылка кнопки можно менять в href -->
+        <a class="button channel-button" href="https://t.me/+WhtFVooAgVZhOTZi" target="_blank" rel="noopener">Перейти в канал</a>
+        <div class="copy">
+          <p class="eyebrow">Женская одежда · Style-MD</p>
+          <h1>Твой стиль<br>начинается здесь</h1>
+          <p class="intro">Присоединяйся к Style-MD и выбирай одежду, которая подчеркнёт твою индивидуальность.</p>
+          <div class="offer">
+            <h2>Твоя первая покупка — выгоднее!</h2>
+            <p>Покупай со скидкой 10% на первую покупку. Используй промокод при оформлении заказа.</p>
+            <div class="coupon">
+              <div><small>ТВОЙ ПРОМОКОД</small><div class="code">STYLE</div></div>
+              <div class="discount">−10%</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>© Style-MD</footer>
+  </div>
+</body>
+</html>
